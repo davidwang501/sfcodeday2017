@@ -3,6 +3,7 @@ var bu = false
 var bd = false
 var ru = false
 var rd = false 
+// lol 
 
 var time = 0
 var cap = "START SHOOTING!"
